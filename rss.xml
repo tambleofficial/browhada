@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>눈썹하다 BROWHADA</title>
+    <link>https://beautyhada.com/</link>
+    <description>대구 북구 침산동 반영구화장 전문 눈썹하다의 소식</description>
+    <language>ko</language>
+    <lastBuildDate>Wed, 09 Dec 2026 08:18:54 GMT</lastBuildDate>
+    <atom:link href="https://beautyhada.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>홈</title>
+      <link>https://beautyhada.com/</link>
+      <guid isPermaLink="true">https://beautyhada.com/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:18:54 GMT</pubDate>
+      <description>눈썹하다 홈 페이지</description>
+    </item>
+    <item>
+      <title>어바웃</title>
+      <link>https://beautyhada.com/#/about</link>
+      <guid isPermaLink="true">https://beautyhada.com/#/about</guid>
+      <pubDate>Wed, 09 Dec 2026 08:18:54 GMT</pubDate>
+      <description>눈썹하다 어바웃 페이지</description>
+    </item>
+    <item>
+      <title>프로그램</title>
+      <link>https://beautyhada.com/#/program</link>
+      <guid isPermaLink="true">https://beautyhada.com/#/program</guid>
+      <pubDate>Wed, 09 Dec 2026 08:18:54 GMT</pubDate>
+      <description>눈썹하다 프로그램 페이지</description>
+    </item>
+    <item>
+      <title>케이스</title>
+      <link>https://beautyhada.com/#/cases</link>
+      <guid isPermaLink="true">https://beautyhada.com/#/cases</guid>
+      <pubDate>Wed, 09 Dec 2026 08:18:54 GMT</pubDate>
+      <description>눈썹하다 케이스 페이지</description>
+    </item>
+    <item>
+      <title>저널</title>
+      <link>https://beautyhada.com/#/journal</link>
+      <guid isPermaLink="true">https://beautyhada.com/#/journal</guid>
+      <pubDate>Wed, 09 Dec 2026 08:18:54 GMT</pubDate>
+      <description>눈썹하다 저널 페이지</description>
+    </item>
+    <item>
+      <title>컨택트</title>
+      <link>https://beautyhada.com/#/contact</link>
+      <guid isPermaLink="true">https://beautyhada.com/#/contact</guid>
+      <pubDate>Wed, 09 Dec 2026 08:18:54 GMT</pubDate>
+      <description>눈썹하다 컨택트 페이지</description>
+    </item>
+  </channel>
+</rss>
