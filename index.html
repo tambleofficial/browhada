@@ -1236,7 +1236,7 @@ main{overflow-x:clip}
   [data-mx="hdr-r"]>a{display:none!important}
   div:has(> image-slot#ph-31){min-height:0!important;height:auto!important;aspect-ratio:1200/1440}
   [data-mx="rail"]::-webkit-scrollbar{display:none}
-  [data-mx="cred"],[data-mx="reels"]{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px!important;padding:0 20px 8px!important;scrollbar-width:none;max-width:none!important;width:auto!important}
+  [data-mx="cred"],[data-mx="reels"]{display:flex!important;gap:12px!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;margin:0 -20px!important;padding:0 20px 8px!important;scrollbar-width:none;max-width:none!important;width:auto!important}
   [data-mx="cred"]::-webkit-scrollbar,[data-mx="reels"]::-webkit-scrollbar{display:none}
   [data-mx="cred"]>*{flex:0 0 80%;scroll-snap-align:start}
   [data-mx="reels"]>*{flex:0 0 66%;scroll-snap-align:start}
@@ -1488,7 +1488,7 @@ button{font-family:inherit}
       <span style="margin-top:6px;font-size:10px;letter-spacing:.32em;color:#6F94AE">1:1 PERSONAL BROW CONSULTING</span>
       <p style="margin:0;font-size:15px;line-height:1.85;color:#5F5F5F;word-break:keep-all">눈썹하다의 대표 서비스는<br>1:1 맞춤 눈썹 디자인 컨설팅입니다.</p>
     </div>
-    <div data-mx="rail" style="display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 22px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch">
+    <div data-mx="rail" style="display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 22px;padding:0 22px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch">
       <sc-for list="{{ sigMob }}" as="c" hint-placeholder-count="6">
         <div style="flex:0 0 76%;scroll-snap-align:start;display:flex;flex-direction:column;gap:12px">
           <div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:38px;line-height:.9">{{ c.n }}</span><span style="display:flex;flex-direction:column;gap:3px"><span style="font-size:11px;letter-spacing:.3em">{{ c.en }}</span><span style="font-size:15px;color:#5F5F5F;word-break:keep-all">{{ c.kr }}</span></span></div>
