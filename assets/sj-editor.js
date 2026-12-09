@@ -170,7 +170,7 @@
       if (!r.ok || !j.ok) throw new Error(j.error || ('저장 실패 (' + r.status + ')'));
       var want = JSON.stringify(files.text ? files.text : files.media).replace(/__UP\d+__/g, function (m) { return (j.map || {})[m] || m; });
       var probe = files.text ? 'text' : 'media';
-      say('저장했어요. 홈페이지에 반영되는 중이에요 (보통 1분 안쪽)…', 0); btn.textContent = '반영 중…';
+      say('저장했어요. 홈페이지에 반영되는 중이에요 (보통 1분 안쪽)…', 0); btn.textContent = '반영 중…'; var ov = document.createElement('div'); ov.id = 'sj-wait'; ov.style.cssText = 'position:fixed;inset:0;z-index:2147482999;background:rgba(255,255,255,.4);cursor:wait'; ov.title = '반영이 끝나면 자동으로 새로고침돼요. 그동안은 수정하지 말아주세요.'; document.body.appendChild(ov); say('저장했어요. 반영이 끝나면 자동으로 새로고침돼요 (보통 1분 안쪽). 그동안은 수정하지 말아주세요.', 0);
       for (var i = 0; i < 60; i++) {
         await new Promise(function (ok) { setTimeout(ok, 4000); });
         try { var c = await (await fetch('/content/' + probe + '.json?ts=' + Date.now(), { cache: 'no-store' })).json(); if (JSON.stringify(c) === want) break; } catch (e) { }
