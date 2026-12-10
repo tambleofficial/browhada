@@ -6,7 +6,7 @@ document.documentElement.classList.add('sj-editing');
  */
 (function () {
   var E = window.__CMS_EDIT || {}, C = window.__CMS || {};
-  var PAGES = [['home', '홈', '/'], ['about', 'ABOUT 소개', '/#/about'], ['program', 'PROGRAM 프로그램', '/#/program'], ['cases', 'CASES 사례', '/#/cases'], ['journal', 'JOURNAL 저널', '/#/journal'], ['contact', 'CONTACT 예약·상담', '/#/contact']];
+  var PAGES = [['home', '홈', '/'], ['about', 'ABOUT 소개', '/about/'], ['program', 'PROGRAM 프로그램', '/program/'], ['cases', 'CASES 사례', '/cases/'], ['journal', 'JOURNAL 저널', '/journal/'], ['contact', 'CONTACT 예약·상담', '/contact/']];
   E.page = ((location.hash || '').replace(/^#\/?/, '').split('/')[0]) || 'home';
   var norm = window.__sjNorm || function (s) { return String(s || '').replace(/\u00a0/g, ' ').replace(/[ \t\r\f\v]+/g, ' ').replace(/ *\n */g, '\n').trim(); };
   var text = JSON.parse(JSON.stringify((C.text && C.text.t) || {}));
