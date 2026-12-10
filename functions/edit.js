@@ -49,6 +49,6 @@ export async function onRequestGet(ctx) {
   let html = await page.text();
   const meta = '<meta name="robots" content="noindex"><script>window.__CMS_EDIT={branch:' + JSON.stringify(branchOf(request, env)) + ',page:' + JSON.stringify(key) + '};</script>';
   html = inject(html, data, meta, false);
-  html = html.replace(/<\/body>/i, '<script src="/assets/sj-editor.js?v=2"></script></body>');
+  html = html.replace(/<\/body>/i, '<script src="/assets/sj-editor.js?v=3"></script></body>');
   return new Response(html, { headers });
 }
