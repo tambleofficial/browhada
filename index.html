@@ -2039,7 +2039,7 @@ button{font-family:inherit}
         <sc-for list="{{ points }}" as="p" hint-placeholder-count="5">
           <div data-rv="row" style="display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:1px solid #EEE8EA">
             <div style="display:flex;flex-direction:column;gap:6px"><span style="font-size:18px;font-weight:600">{{ p.kr }}</span><span style="font-size:11px;letter-spacing:.2em;color:#6F94AE">{{ p.en }}</span></div>
-            <span style="font-size:14px;color:#8C8C8C;line-height:1.8">실제 상담 기록 기준으로 입력</span>
+            <span style="font-size:15px;color:#4F4F4F;line-height:1.8;word-break:keep-all">{{ p.v }}</span>
           </div>
         </sc-for>
       </div>
@@ -2571,7 +2571,7 @@ const CASE_CATS=['ALL','BROW','LIP','HAIR STROKE',"MEN'S"];
 const CASES=[['BROW','Natural Brow'],['LIP','Lip Color'],['HAIR STROKE','Hair Stroke'],["MEN'S","Men's Brow"],['BROW','Ombre Brow'],['LIP','Lip Color'],['HAIR STROKE','Hair Stroke'],['BROW','Shadow Brow'],["MEN'S","Men's Brow"]];
 const POINTS=[['FACE','얼굴형'],['BROW FLOW','기존 결 방향'],['BALANCE','좌우 높이'],['MOOD','원하는 이미지'],['DESIGN','상담 후 결정한 방향']];
 const EXP=[
-[{t:'ACADEMIC',k:'학력',items:[{a:'숭실대학교',b:'뷰티미용예술학과 학사'},{a:'영진사이버대학교',b:'뷰티케어학과 졸업'}]},
+[{t:'ACADEMIC',k:'학력',items:[{a:'숭실대학교',b:'뷰티미용예술학과 학사'},{a:'영진사이버대학교',b:'뷰티케어학과 학사 취득'}]},
  {t:'LICENSE',k:'면허 · 자격',items:[{a:'종합미용사 면허증'},{a:'간호조무사 자격증'},{a:'바디조각체형관리 전문가자격증 3급'},{a:'동안 안티에이징전문가자격증 3급'},{a:'AI 스마트뷰티상담전문가자격증 3급'}]},
  {t:'SPECIALIZED EDUCATION',k:'전문 교육',items:[{a:'The Jogak Special Therapist Course',b:'수료'},{a:'Slow Aging Professional Course',b:'수료'}]}],
 [{t:'PROFESSIONAL CAREER',k:'경력',items:[{a:'K-Beauty International',b:'대구시 북구 지부장'},{a:'HATS Hair Stroke Master',b:'Training Completed'},{a:'AMZ Members Royal Artist',b:'Brow & Lip'},{a:'국제뷰티 분야',b:'대회 및 심사위원 활동'},{a:'SMP',b:'심사위원'}]}],
@@ -2738,7 +2738,7 @@ class Component extends DCLogic {
       caseSlide:CASES.slice(0,6).map((c,i)=>({c:c[0],n:pad3(i+1)})),
       caseCats:CASE_CATS.map((k,i)=>({k,ko:KO[k]||k,...tab(i===s.filter),onClick:()=>this.setState({filter:i,hc:-1})})),
       caseList,gridCols:s.w<1000?2:3,baPct:s.ba+'%',
-      points:POINTS.map(p=>({en:p[0],kr:p[1]})),
+      points:POINTS.map((p,i)=>({en:p[0],kr:p[1],v:['이마가 넓고 볼선이 부드럽게 떨어지는 계란형 얼굴','앞머리 결은 위로 서 있고, 꼬리로 갈수록 숱과 색이 옅어져 눈썹 끝이 흐릿하게 사라지는 상태','한쪽 앞머리가 살짝 높아, 시작점과 꼬리 끝 높이를 맞춰 좌우 균형을 정리','민낯에도 또렷해 보이되 진하지 않은 자연스러운 인상, 입술은 생기 있는 혈색','본래 결을 살린 부드러운 아치형으로 꼬리까지 채우고, 브라운 톤으로 은은하게. 입술은 혈색이 도는 코랄 레드 컬러'][i]})),
       career:EXP[1][0].items,
       expTabs:['EDUCATION','CAREER','AWARDS','JUDGE'].map((k,i)=>({k,...tab(i===s.tab),onClick:()=>this.setState({tab:i})})),
       expGroups:EXP[s.tab].map(g=>({...g,items:g.items.map((it,i)=>({n:pad(i+1),a:it.a,b:it.b||''}))})),
@@ -2754,7 +2754,7 @@ class Component extends DCLogic {
         {n:'04',en:'LOCATION',kr:'대구 침산동',cta:'NAVER PLACE',href:'https://naver.me/5wHq6kuq',target:'_blank'}],
       caseIdx:CASES.slice(0,6).map((c,i)=>({c:c[0],p:c[1],n:pad3(i+1),color:i===s.hcase?'#343434':'#8C8C8C',op:i===s.hcase?1:0,onEnter:()=>this.setState({hcase:i})})),
       caseHover:{n:pad3(s.hcase+1),c:CASES[s.hcase][0],p:CASES[s.hcase][1]},
-      profile:[{k:'MAJOR',v:'숭실대학교 뷰티미용예술학과 학사 · 영진사이버대학교 뷰티케어학과 졸업'},{k:'LICENSE',v:'종합미용사 면허증 · 간호조무사 자격증 외'},{k:'CAREER',v:'K-Beauty International 대구시 북구 지부장 · HATS Hair Stroke Master Training Completed'},{k:'AWARDS',v:'국제뷰티마스터콘테스트 입술 틴트 부문 대상 · 국제뷰티아트컨퍼런스 골드그랑프리'}],
+      profile:[{k:'MAJOR',v:'숭실대학교 뷰티미용예술학과 학사 · 영진사이버대학교 뷰티케어학과 학사 취득'},{k:'LICENSE',v:'종합미용사 면허증 · 간호조무사 자격증 외'},{k:'CAREER',v:'K-Beauty International 대구시 북구 지부장 · HATS Hair Stroke Master Training Completed'},{k:'AWARDS',v:'국제뷰티마스터콘테스트 입술 틴트 부문 대상 · 국제뷰티아트컨퍼런스 골드그랑프리'}],
       reviewCards:BH_RV.map((r,i)=>({n:pad(i+1),prog:r.prog,img:r.img,t:r.t,name:r.name,date:r.date,visit:r.visit,k1:r.k1,k2:r.prog,tone:i%2?'#EAF3F7':'#F7E3E7',av:i%2?'#DDEBF3':'#F3D6DD'})),
       keyCreds:[{t:'학력',a:'숭실대학교',b:'뷰티미용예술학과 학사'},{t:'대표 수상',a:'국제뷰티마스터콘테스트',b:'입술 틴트 부문 대상'},{t:'현재 활동',a:'K-Beauty International',b:'대구시 북구 지부장'}],
       credCols:[
